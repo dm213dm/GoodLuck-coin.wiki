@@ -235,7 +235,7 @@ Everything else is handled by the network.
 9. Contacts
 Author: Dmitry Andreevich Moryganov
 
-Email: 
+Email: Dm213@bk.ru
 
 Official GLC Website: goodluckcoin.ru/
 
